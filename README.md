@@ -8,10 +8,11 @@ Live site: [shiva9198.github.io](https://shiva9198.github.io)
 
 - Confirmed employment, freelance availability, and completed education
 - Evidence-based technology groups without arbitrary proficiency percentages
-- Four selected public projects with direct repository links
+- Six selected projects, with PlaceMe and DevPulse architecture summaries and direct links where public
 - Merged, open, and collaborator contributions with explicit status labels
 - Public-safe current focus that does not expose private repository identities or client details
-- Clearly labelled local prototypes and future playground concepts, without hosted-availability claims
+- Latest résumé download and AI/RAG consultation booking through Fiverr
+- Warm ivory and olive editorial UI with serif typography and an optional dark theme
 
 ## Current stack
 
@@ -45,14 +46,20 @@ npm run build
 ## Content policy
 
 - Name and link only public repositories.
-- Private repositories may inform aggregate technology labels, but their identities, code, architecture, clients, and metrics must never be published.
+- Keep private repository identifiers, source code, credentials, client identities and internal plans out of the portfolio. Professional summaries explicitly supplied in the owner’s résumé may be used when the owner requests publication.
 - Link public contributions to authored commits or pull requests.
 - Keep merged, open, closed-unmerged, and collaborator work clearly separated.
 - Update the underlying GitHub truth document before making future employment or portfolio claims.
 
 Public source of truth: [`docs/GITHUB_TRUTH.md`](docs/GITHUB_TRUTH.md)
 
-## Featured public work
+## Selected work
+
+- [PlaceMe](https://gdarena.placeme.study) — independent project, backend and AI engineering
+- DevPulse — coding-agent monitor; no public repository or hosted demo is claimed
+- [AI/RAG consultation on Fiverr](https://www.fiverr.com/shiv_santosh/consult-on-your-ai-agents-rag-llm-and-full-stack-web-architecture)
+
+## Other public projects
 
 - [Voice Business Onboarding System](https://github.com/shiva9198/voce-to-description-v1)
 - [Campus Eats](https://github.com/shiva9198/campus-eats)

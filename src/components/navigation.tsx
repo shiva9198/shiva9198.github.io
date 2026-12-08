@@ -24,7 +24,6 @@ const trackedSections = [
   { id: 'experience', navId: 'experience' },
   { id: 'projects', navId: 'projects' },
   { id: 'contributions', navId: 'contributions' },
-  { id: 'playground', navId: 'projects' },
   { id: 'contact', navId: 'contact' },
 ];
 
@@ -122,10 +121,10 @@ export const Navigation = memo(function Navigation() {
               type="button"
               aria-label="Back to top"
               whileHover={{ scale: 1.05 }}
-              className="font-bold text-xl text-gradient cursor-pointer"
+              className="font-display text-2xl font-medium text-foreground cursor-pointer"
               onClick={() => scrollToSection('hero')}
             >
-              SS
+              Shiva.
             </motion.button>
 
             {/* Desktop Menu */}

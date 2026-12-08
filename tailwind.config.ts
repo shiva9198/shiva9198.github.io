@@ -47,11 +47,11 @@ const config: Config = {
       },
       borderRadius: {
         sm: "0.5rem",
-        DEFAULT: "1rem",
-        md: "1rem",
-        lg: "1.5rem",
-        xl: "2rem",
-        "2xl": "3rem",
+        DEFAULT: "0.5rem",
+        md: "0.75rem",
+        lg: "1rem",
+        xl: "1.25rem",
+        "2xl": "1.5rem",
         full: "9999px",
       },
       fontFamily: {

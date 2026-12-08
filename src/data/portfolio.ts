@@ -8,7 +8,10 @@ export const portfolioData = {
     email: "shiva24.santosh@gmail.com",
     linkedin: "https://www.linkedin.com/in/shiva-santosh-reddy-aenugu/",
     github: "https://github.com/shiva9198",
-    profile: "I work full-time as a Forward Deployed Engineer at BuildWithRV and am currently building PlaceMe, an AI-powered group discussion preparation platform. I focus on reliable web, mobile, backend, and applied-AI systems—from product interfaces and APIs to retrieval and realtime workflows."
+    fiverr: "https://www.fiverr.com/shiv_santosh/consult-on-your-ai-agents-rag-llm-and-full-stack-web-architecture",
+    resumeUrl: "/resume/Shiva_Santosh_Reddy_Aenugu.pdf",
+    about: "I take AI products from idea to production. I use Claude Code and Codex daily, write agent rules and hooks, and check generated code with tests, type checks and review. My work spans realtime voice pipelines, retrieval quality, backend reliability and the product interfaces around them.",
+    profile: "I build AI agents, realtime voice systems and full-stack products. At BuildWithRV, I turn operational problems into working software. Independently, I am building PlaceMe, a placement-practice platform with live group discussions and AI feedback."
   },
 
   skills: [
@@ -19,8 +22,17 @@ export const portfolioData = {
         { name: "RAG & GraphRAG", icon: "brain", evidence: "Production experience" },
         { name: "LangChain & LangGraph", icon: "workflow", evidence: "Production experience" },
         { name: "FAISS & Neo4j", icon: "network", evidence: "Production experience" },
-        { name: "Whisper & Voice AI", icon: "microphone", evidence: "Public projects" },
-        { name: "LLM Integrations", icon: "bot", evidence: "Current work" }
+        { name: "LiveKit & AssemblyAI", icon: "microphone", evidence: "PlaceMe voice pipeline" },
+        { name: "Gemini, Claude & OpenAI", icon: "bot", evidence: "LLM integrations and evaluation" }
+      ]
+    },
+    {
+      title: "Coding Agents & Quality",
+      color: "bg-cyan-500",
+      items: [
+        { name: "Claude Code & Codex", icon: "code", evidence: "Daily development" },
+        { name: "MCP, Agent Rules & Hooks", icon: "workflow", evidence: "DevPulse and current work" },
+        { name: "Vitest, Playwright & pytest", icon: "test", evidence: "Testing and code review" }
       ]
     },
     {
@@ -61,7 +73,7 @@ export const portfolioData = {
       degree: "Bachelor of Technology in Computer Science",
       major: "Artificial Intelligence and Machine Learning",
       institution: "Sreyas Institute of Engineering and Technology",
-      period: "2022 - April 2026",
+      period: "October 2022 - April 2026",
       type: "completed"
     },
     {
@@ -79,6 +91,7 @@ export const portfolioData = {
   ],
 
   certificates: [
+    { name: "Introduction to Model Context Protocol", issuer: "Anthropic", date: "March 2026", icon: "code" },
     { name: "Python", issuer: "Kaggle", date: "2024", icon: "code" },
     { name: "SQL", issuer: "HackerRank", date: "2024", icon: "database" },
     { name: "Machine Learning", issuer: "Kaggle", date: "2024", icon: "brain" },
@@ -87,83 +100,184 @@ export const portfolioData = {
 
   experience: [
     {
-      company: "BuildWithRV",
-      position: "Forward Deployed Engineer",
-      period: "July 2026 - Present",
-      type: "Full-time",
-      description: [
-        "Build and ship production software in a full-time Forward Deployed Engineer role.",
-        "Work across web, mobile, backend, and applied-AI product development."
-      ],
-      technologies: ["Product Engineering", "Full-Stack Development", "Applied AI"]
+        "company": "BuildWithRV",
+        "position": "Forward Deployed Engineer",
+        "period": "July 2026 - Present",
+        "type": "Full-time",
+        "description": [
+            "Reduced order fulfillment time from about one day to one hour for a quick-commerce client with dispatch and routing optimization.",
+            "Built a Claude-powered assistant, status search and analytics for a dispatcher console supporting about 50 drivers and 300 tasks per day.",
+            "Built a FastAPI commodity-price application that extracts prices from WhatsApp messages and PDF reports and presents them in a dashboard with role-based access."
+        ],
+        "technologies": [
+            "Python",
+            "FastAPI",
+            "Claude API",
+            "Dispatch & Routing",
+            "Full-Stack Development"
+        ]
     },
     {
-      company: "Independent",
-      position: "Freelance Software Developer",
-      period: "Present",
-      type: "Freelance",
-      description: [
-        "Take on selected web, mobile, backend, and applied-AI engagements.",
-        "Keep client identities and private project details confidential."
-      ],
-      technologies: ["Web", "Mobile", "Backend", "AI Systems"]
+        "company": "Ekthaa",
+        "position": "Head of Artificial Intelligence",
+        "period": "December 2025 - August 2026",
+        "type": "Part-time",
+        "description": [
+            "Improved retrieval speed by 70% across 500+ businesses using semantic search on free-tier infrastructure.",
+            "Expanded search across 5 km, 10 km, district and state tiers, with automatic radius expansion when results were sparse."
+        ],
+        "technologies": [
+            "OpenAI Embeddings",
+            "FAISS",
+            "LangChain",
+            "Llama 3.1",
+            "FastAPI"
+        ]
     },
     {
-      company: "Regality AI",
-      position: "AI/ML Intern",
-      period: "May 2025 - July 2025",
-      type: "Internship",
-      description: [
-        "Contributed to a GraphRAG architecture for an LLM question-answering system.",
-        "Built retrieval workflows with LangChain, Neo4j, vector embeddings, and graph-based context expansion.",
-        "Worked on prompt design, hybrid retrieval, and Dockerized AI services."
-      ],
-      technologies: ["LangChain", "Neo4j", "Python", "Docker", "GraphRAG"]
+        "company": "Regality AI",
+        "position": "AI/ML Engineer Intern",
+        "period": "May 2025 - August 2025",
+        "type": "Internship",
+        "description": [
+            "Improved multi-hop question-answering accuracy by 35% on a 200-query benchmark using GraphRAG with LangChain, LangGraph and Neo4j.",
+            "Reduced hallucinations by 40%, measured with RAGAS, using hybrid vector-graph retrieval and structured-output validation.",
+            "Cut AI-service deployment time by 60% with Docker containers and automated initialization."
+        ],
+        "technologies": [
+            "LangChain",
+            "LangGraph",
+            "Neo4j",
+            "RAGAS",
+            "Python",
+            "Docker"
+        ]
     }
-  ],
+],
 
   projects: [
     {
-      title: "Voice Business Onboarding System",
-      subtitle: "Voice-to-Structured Business Data",
-      description: "Turns spoken business and product details into structured, reviewable data through transcription, field extraction, and a responsive interface.",
-      technologies: ["Whisper", "Groq", "Llama", "Flask", "React", "TypeScript"],
-      githubUrl: "https://github.com/shiva9198/voce-to-description-v1",
-      liveUrl: null,
-      featured: true,
-      playgroundDemo: "voice-assistant"
+        "title": "PlaceMe",
+        "subtitle": "Independent Project \u00b7 Backend & AI Engineering",
+        "description": "A live placement-practice platform combining realtime group discussions, per-speaker transcripts, AI scoring, aptitude tests and placement-office workflows. I own the backend and AI systems, from voice ingestion to reliable evaluation under campus load.",
+        "technologies": [
+            "LiveKit Agents",
+            "Python",
+            "Gemini",
+            "AssemblyAI",
+            "Redis",
+            "React",
+            "TypeScript",
+            "Supabase"
+        ],
+        "githubUrl": null,
+        "liveUrl": "https://gdarena.placeme.study",
+        "featured": true,
+        "playgroundDemo": null,
+        "caseStudy": {
+            "role": "Founding engineer, Backend & AI \u00b7 July 2026 - Present \u00b7 Independent project",
+            "flow": ["Students join a LiveKit voice room", "LiveKit agent streams speakers to AssemblyAI", "Per-speaker transcripts feed Gemini rubric evaluation", "Quota controls, retries and Redis limits support concurrent rooms"],
+            "decisions": [
+                "Built a LiveKit server agent that joins each voice room, streams speakers to AssemblyAI and stores per-speaker transcripts; added detection for missing transcription streams.",
+                "Designed Gemini evaluation across a five-part rubric, with per-model concurrency/RPM quotas, retries and backoff. Treated student speech as untrusted prompt input.",
+                "Built a validated, difficulty-calibrated 300-question aptitude bank and prepared campus sessions with Redis-shared rate limits, indexed room reads, room caps and a multi-room load simulator.",
+                "Shipped the TPO portal and admin analytics, supervised campus tests and contributed 160+ merged PRs and about 600 commits."
+            ]
+        }
     },
     {
-      title: "Campus Eats",
-      subtitle: "Realtime Campus Ordering Platform",
-      description: "Full-stack campus ordering system with student and admin workflows, realtime order tracking, authentication, QR-based pickup, and menu management.",
-      technologies: ["React", "Node.js", "Express", "MongoDB", "Convex", "JWT"],
-      githubUrl: "https://github.com/shiva9198/campus-eats",
-      liveUrl: null,
-      featured: true,
-      playgroundDemo: null
+        "title": "DevPulse",
+        "subtitle": "Coding-Agent Monitor \u00b7 FastAPI & Flutter",
+        "description": "An Android dashboard for monitoring Claude Code and Codex sessions without watching terminals. Hooks capture session, prompt, permission and stop events; a FastAPI backend combines them with GitHub and YouTrack activity.",
+        "technologies": [
+            "Python",
+            "FastAPI",
+            "Flutter",
+            "Claude Code",
+            "Codex Hooks",
+            "GitHub",
+            "YouTrack"
+        ],
+        "githubUrl": null,
+        "liveUrl": null,
+        "featured": true,
+        "playgroundDemo": null,
+        "caseStudy": {
+            "role": "Project developer \u00b7 Coding-agent workflow tooling",
+            "flow": ["Claude Code and Codex lifecycle hooks", "FastAPI receives and combines agent events", "GitHub and YouTrack add project context", "Flutter Android dashboard displays session activity"],
+            "decisions": [
+                "Built hooks that send Claude Code and Codex lifecycle events to a FastAPI backend.",
+                "Combined agent events with GitHub and YouTrack data to provide context alongside session activity.",
+                "Built an always-on Flutter Android dashboard for following parallel agent sessions from one place."
+            ]
+        }
     },
     {
-      title: "SHL Assessment Recommendation System",
-      subtitle: "Evaluated Vector-Search Recommender",
-      description: "Matches natural-language hiring requirements to assessment products using embeddings and vector similarity, with a reproducible Recall@10 evaluation workflow.",
-      technologies: ["FastAPI", "ChromaDB", "LangChain", "OpenRouter", "Python"],
-      githubUrl: "https://github.com/shiva9198/shl-assessment-recommendation",
-      liveUrl: null,
-      featured: false,
-      playgroundDemo: null
+        "title": "Voice Business Onboarding System",
+        "subtitle": "Voice-to-Structured Business Data",
+        "description": "Turns spoken business and product details into structured, reviewable data through transcription, field extraction, and a responsive interface.",
+        "technologies": [
+            "Whisper",
+            "Groq",
+            "Llama",
+            "Flask",
+            "React",
+            "TypeScript"
+        ],
+        "githubUrl": "https://github.com/shiva9198/voce-to-description-v1",
+        "liveUrl": null,
+        "featured": false,
+        "playgroundDemo": null
     },
     {
-      title: "Multilingual Speech-to-Text Engine",
-      subtitle: "Offline Multilingual Transcription",
-      description: "Runs multilingual transcription locally, detects more than 100 languages, and can translate detected speech into English.",
-      technologies: ["Python", "Faster-Whisper", "Whisper large-v3", "VAD"],
-      githubUrl: "https://github.com/shiva9198/multilingual-speech-to-text-engine",
-      liveUrl: null,
-      featured: false,
-      playgroundDemo: null
+        "title": "Campus Eats",
+        "subtitle": "Realtime Campus Ordering Platform",
+        "description": "Full-stack campus ordering system with student and admin workflows, realtime order tracking, authentication, QR-based pickup, and menu management.",
+        "technologies": [
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "Convex",
+            "JWT"
+        ],
+        "githubUrl": "https://github.com/shiva9198/campus-eats",
+        "liveUrl": null,
+        "featured": false,
+        "playgroundDemo": null
+    },
+    {
+        "title": "SHL Assessment Recommendation System",
+        "subtitle": "Evaluated Vector-Search Recommender",
+        "description": "Achieved Mean Recall@10 of 0.51 on labeled queries by matching natural-language hiring requirements to assessment products with embeddings and vector similarity. Built structured API responses and a reproducible evaluation workflow.",
+        "technologies": [
+            "FastAPI",
+            "ChromaDB",
+            "LangChain",
+            "OpenRouter",
+            "Python"
+        ],
+        "githubUrl": "https://github.com/shiva9198/shl-assessment-recommendation",
+        "liveUrl": null,
+        "featured": false,
+        "playgroundDemo": null
+    },
+    {
+        "title": "Multilingual Speech-to-Text Engine",
+        "subtitle": "Offline Multilingual Transcription",
+        "description": "Runs multilingual transcription locally, detects more than 100 languages, and can translate detected speech into English.",
+        "technologies": [
+            "Python",
+            "Faster-Whisper",
+            "Whisper large-v3",
+            "VAD"
+        ],
+        "githubUrl": "https://github.com/shiva9198/multilingual-speech-to-text-engine",
+        "liveUrl": null,
+        "featured": false,
+        "playgroundDemo": null
     }
-  ],
+],
 
   contributions: [
     {
@@ -214,7 +328,7 @@ export const portfolioData = {
   ],
 
   currentWork: {
-    lastUpdated: "2026-08-22",
+    lastUpdated: "2026-12-08",
     focus: [
       {
         title: "Full-time product engineering",
@@ -225,17 +339,17 @@ export const portfolioData = {
       },
       {
         title: "Building PlaceMe",
-        description: "Developing an AI-powered group discussion preparation platform with live-session and feedback workflows.",
+        description: "Building realtime group discussions, AI evaluation, aptitude testing and placement-office workflows as an independent project.",
         status: "Building",
         tech: ["React", "TypeScript", "Realtime", "Testing"],
-        url: "https://placeme.study"
+        url: "https://gdarena.placeme.study"
       },
       {
         title: "Selected freelance work",
-        description: "Available for clearly scoped web, mobile, backend, and applied-AI engagements.",
+        description: "AI agent and RAG architecture reviews, with clear next steps and written plans available through Fiverr.",
         status: "Available",
-        tech: ["React", "React Native", "FastAPI", "TypeScript"],
-        url: null
+        tech: ["AI Agents", "RAG", "Architecture", "FastAPI"],
+        url: "https://www.fiverr.com/shiv_santosh/consult-on-your-ai-agents-rag-llm-and-full-stack-web-architecture"
       }
     ],
     learning: [

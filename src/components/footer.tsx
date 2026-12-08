@@ -17,7 +17,7 @@ export function Footer() {
       <div
         className="pointer-events-none absolute inset-0"
         style={{
-          background: 'radial-gradient(60% 100% at 50% 0%, rgba(147, 129, 255, 0.08), transparent 70%)',
+          background: 'radial-gradient(60% 100% at 50% 0%, rgba(88, 100, 58, 0.04), transparent 70%)',
         }}
       />
 
@@ -26,7 +26,7 @@ export function Footer() {
           {/* Brand */}
           <div>
                         <h3 className="text-xl font-bold text-gradient mb-2">
-              SS
+              Shiva.
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Forward Deployed Engineer at BuildWithRV, building PlaceMe and reliable web, mobile,
@@ -61,6 +61,7 @@ export function Footer() {
           {/* Social Links */}
           <div>
             <h4 className="font-semibold text-gradient-alt mb-4">Connect</h4>
+            <a href={personal.fiverr} target="_blank" rel="noopener noreferrer" className="mb-4 inline-block text-sm text-primary underline underline-offset-4">Book an AI/RAG Review on Fiverr</a>
             <div className="flex justify-center md:justify-start space-x-4">
               <motion.a
                 href={personal.github}

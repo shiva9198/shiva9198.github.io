@@ -6,8 +6,8 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const stats = [
   { value: 'FDE', label: 'BuildWithRV', title: 'Forward Deployed Engineer' },
-  { value: '4', label: 'Featured Public Projects' },
-  { value: '8', label: 'Merged External PRs' },
+  { value: String(portfolioData.projects.length), label: 'Selected Projects' },
+  { value: '160+', label: 'Merged PlaceMe PRs' },
   { value: 'Apr 2026', label: 'B.Tech Completed' },
 ];
 
@@ -35,7 +35,7 @@ export function AboutSection() {
                 <div>
                   <h3 className="mb-3 text-lg font-semibold text-foreground">How I Work</h3>
                   <p className="leading-relaxed text-muted-foreground">
-                    {personal.profile}
+                    {personal.about}
                   </p>
                 </div>
 

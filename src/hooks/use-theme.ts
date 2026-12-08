@@ -9,11 +9,11 @@ interface ThemeStore {
 export const useTheme = create<ThemeStore>()(
   persist(
     (set) => ({
-      isDark: true, // Default to dark mode
+      isDark: false, // Editorial design defaults to light mode
       toggleTheme: () => set((state) => ({ isDark: !state.isDark })),
     }),
     {
-      name: 'theme-storage',
+      name: 'portfolio-editorial-theme',
       storage: createJSONStorage(() => localStorage),
     }
   )

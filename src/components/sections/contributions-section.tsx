@@ -45,7 +45,7 @@ export function ContributionsSection() {
                 <CardContent className="p-6 h-full flex flex-col">
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div>
-                      <p className="code-sm text-sky-700 dark:text-secondary">{contribution.repository}</p>
+                      <p className="code-sm text-primary">{contribution.repository}</p>
                       <h3 className="text-xl font-bold text-gradient-alt mt-1">{contribution.title}</h3>
                     </div>
                     <Badge variant="outline" className={statusClass[contribution.status].badge}>

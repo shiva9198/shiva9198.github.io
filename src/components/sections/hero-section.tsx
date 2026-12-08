@@ -1,115 +1,56 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { ArrowDown, ArrowUpRight, Download } from 'lucide-react';
 import { portfolioData } from '@/data/portfolio';
 import { Button } from '@/components/ui/button';
-import { ArrowDown, ExternalLink, GitPullRequest, Rocket } from 'lucide-react';
+
+const selectedWork = [
+  { number: '01', name: 'PlaceMe', category: 'Independent project', description: 'Realtime group discussions and AI feedback for placement practice.', href: 'https://gdarena.placeme.study', external: true },
+  { number: '02', name: 'DevPulse', category: 'Developer tools', description: 'Following Claude Code and Codex sessions from an Android dashboard.', href: '#projects', external: false },
+];
 
 export function HeroSection() {
   const { personal } = portfolioData;
-
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
-    <section className="relative flex min-h-screen items-center overflow-hidden">
-      {/* Quiet radial field instead of 50 floating particles - the dot-matrix
-          canvas texture itself comes from body; this just adds a focal glow */}
-      <div
-        className="pointer-events-none absolute inset-0"
-        style={{
-          background:
-            'radial-gradient(60% 50% at 50% 0%, rgba(56, 189, 248, 0.12), transparent 70%)',
-        }}
-      />
-
-      <div className="container relative z-10 mx-auto px-6 py-32">
-        <div className="mx-auto max-w-4xl">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="code-sm mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-muted-foreground"
-          >
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            {personal.employment} · {personal.availability}
-          </motion.div>
-
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.05 }}
-            className="text-5xl font-bold leading-[1.05] tracking-tight text-foreground sm:text-6xl md:text-display"
-          >
-            {personal.name}
-          </motion.h1>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.12 }}
-            className="mt-5 max-w-2xl text-xl font-normal text-sky-700 dark:text-secondary sm:text-2xl"
-          >
-            {personal.tagline}
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg"
-          >
-            {personal.profile}
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.28 }}
-            className="mt-10 flex flex-wrap items-center gap-3"
-          >
-            <Button onClick={() => scrollToSection('projects')} size="lg" className="group">
-              <Rocket className="mr-2 h-4 w-4" />
-              View Projects
-            </Button>
-
-            <Button
-              onClick={() => scrollToSection('contributions')}
-              variant="outline"
-              size="lg"
-            >
-              <GitPullRequest className="mr-2 h-4 w-4" />
-              Public Contributions
-            </Button>
-
-            <Button
-              onClick={() => window.open('https://placeme.study', '_blank', 'noopener,noreferrer')}
-              variant="ghost"
-              size="lg"
-              className="text-muted-foreground"
-            >
-              Visit PlaceMe
-              <ExternalLink className="ml-2 h-4 w-4" />
-            </Button>
-          </motion.div>
+    <section className="editorial-hero relative">
+      <div className="container mx-auto px-6">
+        <div className="hero-grid">
+          <div>
+            <p className="eyebrow mb-6">SOFTWARE ENGINEER / HYDERABAD, INDIA</p>
+            <h1 className="hero-headline">Shiva Santosh<br /><span className="text-primary">Reddy Aenugu.</span></h1>
+            <p className="mt-8 max-w-lg text-lg leading-relaxed text-foreground sm:text-xl">
+              I build software around the way people work.<br className="hidden sm:block" /> Lately, that means AI agents, voice systems and the products around them.
+            </p>
+            <p className="mt-5 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Full-time Forward Deployed Engineer at BuildWithRV. Outside work, I am building PlaceMe and tools that make coding-agent workflows easier to follow.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Button asChild size="lg"><a href="#projects">Selected work<ArrowDown className="ml-3 h-4 w-4" /></a></Button>
+              <Button asChild variant="outline" size="lg"><a href={personal.resumeUrl} download="Shiva_Santosh_Reddy_Aenugu.pdf"><Download className="mr-2 h-4 w-4" />Résumé</a></Button>
+            </div>
+            <a href={personal.fiverr} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center gap-2 text-sm text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">
+              AI &amp; RAG consultations on Fiverr<ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+          </div>
+          <aside className="hero-work" aria-label="Selected current work">
+            <div className="work-index-heading"><span className="eyebrow">A SMALL SELECTION</span><span className="text-xs text-muted-foreground">2026</span></div>
+            <h2 className="mt-6 text-3xl font-medium sm:text-4xl">What I’m working on.</h2>
+            <div className="mt-8">
+              {selectedWork.map(work => <a key={work.number} href={work.href} target={work.external ? '_blank' : undefined} rel={work.external ? 'noopener noreferrer' : undefined} className="work-index-link group">
+                <span className="work-index-number">{work.number}</span>
+                <div className="min-w-0"><span className="text-xs text-muted-foreground">{work.category}</span><h3 className="mt-1 text-2xl font-medium">{work.name}</h3><p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">{work.description}</p></div>
+                <ArrowUpRight className="mt-1 h-4 w-4 text-primary transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>)}
+            </div>
+            <p className="mt-7 flex items-center gap-2 text-xs text-muted-foreground"><span className="h-1.5 w-1.5 rounded-full bg-primary" />Available for a small number of freelance projects.</p>
+          </aside>
+        </div>
+        <div className="hero-proof" aria-label="Selected engineering results">
+          <div><strong>~1 day → ~1 hour</strong><span>Order fulfillment · BuildWithRV</span></div>
+          <div><strong>70% faster retrieval</strong><span>Semantic search · Ekthaa</span></div>
+          <div><strong>160+ merged PRs</strong><span>Independent project · PlaceMe</span></div>
         </div>
       </div>
-
-      <motion.button
-        type="button"
-        aria-label="Scroll to About section"
-        onClick={() => scrollToSection('about')}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.8, delay: 0.6 }}
-        className="absolute bottom-10 left-1/2 z-10 -translate-x-1/2 text-muted-foreground/60 transition-colors hover:text-sky-700 dark:hover:text-secondary"
-      >
-        <ArrowDown className="h-5 w-5" />
-      </motion.button>
     </section>
   );
 }

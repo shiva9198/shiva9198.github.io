@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Inter, Cormorant_Garamond, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from '@/components/theme-provider';
 import { ErrorBoundary } from '@/components/error-boundary';
@@ -9,7 +9,7 @@ const inter = Inter({
   variable: "--font-body",
 });
 
-const hankenGrotesk = Hanken_Grotesk({
+const displaySerif = Cormorant_Garamond({
   subsets: ["latin"],
   variable: "--font-display",
   weight: ["500", "600", "700"],
@@ -48,7 +48,7 @@ export default function RootLayout({
             __html: `
               (function() {
                 try {
-                  const theme = localStorage.getItem('theme-storage');
+                  const theme = localStorage.getItem('portfolio-editorial-theme');
                   if (theme) {
                     const parsed = JSON.parse(theme);
                     // Handle both old and new Zustand storage formats
@@ -59,12 +59,12 @@ export default function RootLayout({
                       document.documentElement.classList.remove('dark');
                     }
                   } else {
-                    // Default to dark mode
-                    document.documentElement.classList.add('dark');
+                    // Default to the light editorial palette
+                    document.documentElement.classList.remove('dark');
                   }
                 } catch (e) {
-                  // Default to dark mode if error
-                  document.documentElement.classList.add('dark');
+                  // Default to the light editorial palette if error
+                  document.documentElement.classList.remove('dark');
                 }
               })();
             `,
@@ -72,7 +72,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} ${hankenGrotesk.variable} ${jetBrainsMono.variable} ${inter.className} antialiased min-h-screen bg-background text-foreground`}
+        className={`${inter.variable} ${displaySerif.variable} ${jetBrainsMono.variable} ${inter.className} antialiased min-h-screen bg-background text-foreground`}
         suppressHydrationWarning
       >
         <ErrorBoundary>

@@ -45,6 +45,7 @@ export function ContactSection() {
   };
 
   const contactMethods = [
+    { icon: BrainCircuit, label: 'Fiverr', value: 'Book an AI agent or RAG architecture review', href: personal.fiverr },
     {
       icon: Mail,
       label: 'Email',
@@ -86,8 +87,8 @@ export function ContactSection() {
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Contact Information */}
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
             className="space-y-8"
@@ -108,15 +109,15 @@ export function ContactSection() {
                   href={method.href}
                   target={method.href.startsWith('http') ? '_blank' : undefined}
                   rel={method.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  whileHover={{ x: 10, transition: { duration: 0.2 } }}
+                  whileHover={{ y: -2, transition: { duration: 0.2 } }}
                   className="flex items-center p-4 glass border-0 rounded-lg group hover:animate-glow transition-all duration-300 cursor-pointer"
                 >
                   <div className="w-12 h-12 rounded-full flex items-center justify-center mr-4 bg-secondary/15">
-                    <method.icon className="w-6 h-6 text-sky-700 dark:text-secondary" />
+                    <method.icon className="w-6 h-6 text-primary" />
                   </div>
                   <div className="flex-1">
                     <div className="font-semibold text-gradient-alt mb-1">
@@ -158,8 +159,8 @@ export function ContactSection() {
 
           {/* Contact Form */}
           <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
