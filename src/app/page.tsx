@@ -35,9 +35,6 @@ export default function HomePage() {
           <HeroSection />
         </section>
 
-        {/* Projects Section */}
-        <ProjectsSection />
-
         {/* About Section */}
         <AboutSection />
 
@@ -47,14 +44,13 @@ export default function HomePage() {
         {/* Current Work Section */}
         <CurrentWorkSection />
 
-        {/* Education Section */}
+        {/* Experience and related qualifications */}
+        <ExperienceSection />
         <EducationSection />
-
-        {/* Certificates Section */}
         <CertificatesSection />
 
-        {/* Experience Section */}
-        <ExperienceSection />
+        {/* Projects Section */}
+        <ProjectsSection />
 
         {/* Public Contributions Section */}
         <ContributionsSection />
