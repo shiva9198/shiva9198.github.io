@@ -8,6 +8,7 @@ export const portfolioData = {
     email: "shiva24.santosh@gmail.com",
     linkedin: "https://www.linkedin.com/in/shiva-santosh-reddy-aenugu/",
     github: "https://github.com/shiva9198",
+    topmate: "https://topmate.io/shiv_santosh/",
     fiverr: "https://www.fiverr.com/shiv_santosh/consult-on-your-ai-agents-rag-llm-and-full-stack-web-architecture",
     resumeUrl: "/resume/Shiva_Santosh_Reddy_Aenugu.pdf",
     about: "I take AI products from idea to production. I use Claude Code and Codex daily, write agent rules and hooks, and check generated code with tests, type checks and review. My work spans realtime voice pipelines, retrieval quality, backend reliability and the product interfaces around them.",

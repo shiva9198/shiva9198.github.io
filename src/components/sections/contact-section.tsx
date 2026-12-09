@@ -10,6 +10,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
 import {
   BrainCircuit,
+  CalendarDays,
   ExternalLink,
   GitPullRequest,
   Github,
@@ -45,6 +46,7 @@ export function ContactSection() {
   };
 
   const contactMethods = [
+    { icon: CalendarDays, label: 'Topmate', value: 'Book a session with me', href: personal.topmate },
     { icon: BrainCircuit, label: 'Fiverr', value: 'Book an AI agent or RAG architecture review', href: personal.fiverr },
     {
       icon: Mail,

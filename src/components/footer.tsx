@@ -61,6 +61,7 @@ export function Footer() {
           {/* Social Links */}
           <div>
             <h4 className="font-semibold text-gradient-alt mb-4">Connect</h4>
+            <a href={personal.topmate} target="_blank" rel="noopener noreferrer" className="mb-4 block text-sm text-primary underline underline-offset-4">Book a session on Topmate</a>
             <a href={personal.fiverr} target="_blank" rel="noopener noreferrer" className="mb-4 inline-block text-sm text-primary underline underline-offset-4">Book an AI/RAG Review on Fiverr</a>
             <div className="flex justify-center md:justify-start space-x-4">
               <motion.a
