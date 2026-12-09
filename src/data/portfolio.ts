@@ -172,7 +172,7 @@ export const portfolioData = {
             "Supabase"
         ],
         "githubUrl": null,
-        "liveUrl": "https://gdarena.placeme.study",
+        "liveUrl": "https://placeme.study",
         "featured": true,
         "playgroundDemo": null,
         "caseStudy": {
